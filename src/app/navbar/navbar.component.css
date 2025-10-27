@@ -1,0 +1,9 @@
+.navbar .nav-link.active2{
+    color: rgb(161, 72, 161) !important;
+}
+.navbar-brand{
+        font-family:"Bitcount Grid Single", system-ui;
+}
+.nav-item{
+    font-family:"Bitcount Grid Single", system-ui;
+}

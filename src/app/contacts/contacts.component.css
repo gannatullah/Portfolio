@@ -1,0 +1,30 @@
+.container{
+-webkit-box-shadow:-2px 2px 20px 10px rgba(237,76,255,0.22);
+-moz-box-shadow: -2px 2px 20px 10px rgba(237,76,255,0.22);
+box-shadow: -2px 2px 20px 10px rgba(237,76,255,0.22);
+}
+.form-control {
+  border-top: none !important;
+  border-bottom: 2px solid plum;
+  margin: 30px;
+  width: 300px;
+}
+.btn{
+    background-color: plum;
+    color: white;
+        transform: translateX(255px);
+
+}
+.btn:hover{
+    background-color: rgb(161, 72, 161);
+}
+.custom-border {
+  border: 1px solid plum; 
+  border-radius: 10px; 
+  width: 400px;
+  padding: 10px;
+}
+img{
+    transform: translate(350px, -150px) rotate(-15deg);
+    width: 200px;
+}

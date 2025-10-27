@@ -1,0 +1,22 @@
+.footer-top {
+  position: fixed;
+  bottom: 40px; 
+  width: 100%;
+  z-index: 1030;
+  background-color: plum;
+}
+
+.footer-bottom {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 1020;
+  background-color: rgb(161, 72, 161);
+}
+i{
+  cursor: pointer;
+  color: black;
+}
+i:hover{
+   color: rgb(161, 72, 161);
+}

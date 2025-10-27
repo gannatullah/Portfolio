@@ -1,0 +1,14 @@
+.name{
+    font-family:"Bitcount Grid Single", system-ui;
+    font-weight: 500;
+    color: plum;
+}
+.pic img {
+  width: 400px; 
+  height: auto;
+  border-radius: 20px; 
+    transform: translate(100px, -15px);
+
+}
+
+
